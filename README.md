@@ -44,7 +44,7 @@ Each block's R labs belong in `R_labs/Block1/` through `R_labs/Block7/`.
 
 ### Block 2: Linear mixed effects models 
 
-+ Fixed effects, random random effects
++ Fixed effects, random effects
 + Longitudinal and hierarchical data  
 + Multilevel and crossed effects
 + Robust inference in LME models
