@@ -16,7 +16,7 @@ University of Economics, Prague
 
 --- 
 
-### Block 1: Overview of estimation methods for microeconometric tasks  
+### Block 1: Microeconometric models and estimators
 
 + Linear and generalized linear models  
 + Instrumental variable regression & diagnostic tests  
@@ -30,7 +30,16 @@ University of Economics, Prague
 
 --- 
 
-### Block 2: Treatment effects analysis  
+### Block 2: Linear mixed effects models 
+
++ Fixed effects, random random effects
++ Longitudinal and hierarchical data  
++ Multilevel and crossed effects
++ Robust inference in LME models
+
+--- 
+
+### Block 3: Treatment effects analysis  
 
 + Treatment effects analysis: introduction to the topic, assumptions, self-selection problem
 + Average treatment effect (ATE), average treatment effect of the treated (ATET)  
@@ -43,16 +52,22 @@ University of Economics, Prague
 
 --- 
 
-### Block 3: LDVs - Models for binary and count dependent variables  
+### Block 4: Models for binary dependent variables  
 
-+ Binary dependent variable: logit, probit, marginal effects, diagnostic tests  
-+ Binary dependent variable: confusion matrix, ROC curve, separated variable problem, marginal effects for models with interaction terms  
-+ Count-data models: Poisson and NB distributions, estimation, diagnostics, controlling for exposure/offset  
++ Logit, probit, marginal effects, diagnostic tests  
++ Confusion matrix, ROC curve  
++ Separated variable problem, marginal effects for models with interaction terms  
+
+--- 
+
+### Block 5: Count data models  
+
++ Poisson and NB distributions, estimation, diagnostics, controlling for exposure/offset  
 + Zero-inflated and hurdle models
 
 --- 
 
-### Block 4: LDVs - Models for multinomial dependent variables  
+### Block 6: Multinomial dependent variables  
 
 + Unordered dependent variables: conditional, multinomial, and mixed logit models, models with hierarchical structure  
 + Ordered dependent variables: estimation methods, marginal effects, interpretation  
@@ -65,7 +80,7 @@ University of Economics, Prague
 
 --- 
 
-### Block 5: LDVs - Other types of limited dependent variables  
+### Block 7: Other types of limited dependent variables and models
 
 + Censored and truncated data, Tobit model  
 + Heckit (sample selection models)  
