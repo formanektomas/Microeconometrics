@@ -2,3 +2,9 @@ theme: jekyll-theme-modernist
 title: 4EK664 & 4EK464
 tagline: Microeconometrics & Mikroekonometrie
 description: "Study materials: lectures and R-labs/seminars"
+
+exclude:
+  - R_labs/
+  - presentation_codes/
+  - data/
+  - .Rproj.user/

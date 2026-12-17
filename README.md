@@ -9,6 +9,18 @@ Department of Econometrics
 Faculty of Informatics and Statistics  
 University of Economics, Prague  
 
+## Running the R materials
+
+Open `Microeconometrics.Rproj` in RStudio before running or rendering course materials. Put shared datasets in `data/` and use `{here}` to resolve paths from the project root (`install.packages("here")` if needed).
+
+| Folder | Content |
+|---|---|
+| [`presentations/`](presentations) | Lecture presentation PDFs |
+| [`presentation_codes/`](presentation_codes) | R scripts for figures and examples used in presentations |
+| [`data/`](data) | Shared datasets for lectures and R labs |
+| [`R_labs/`](R_labs) | R labs grouped by the seven course blocks |
+
+Each block's R labs belong in `R_labs/Block1/` through `R_labs/Block7/`.
 
 --- 
 
