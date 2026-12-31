@@ -36,8 +36,10 @@ Each block's R labs belong in `R_labs/Block1/` through `R_labs/Block7/`.
 + Generalized addtive models (GAMs)  
 + Simulation methods in microeconometrics, bootstrap, cross-validation  
 
-**Case studies and applications**  
-+ [https://m-clark.github.io/generalized-additive-models/application.html](https://m-clark.github.io/generalized-additive-models/application.html){:target="_blank"}  
+#### Readings for Block 1 
+
++ [James et al.: An Introduction to Statistical Learning with Applications in R, chapters 5 - 7, 13](https://www.statlearning.com){:target="_blank"}   
++ [https://m-clark.github.io/generalized-additive-models/application.html](https://m-clark.github.io/generalized-additive-models/application.html){:target="_blank"}   
 
 
 --- 
